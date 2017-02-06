@@ -9,16 +9,6 @@ sshコマンドが使える環境では以下のコマンドでログインで�
 ssh ubuntu@ubuntu.local
 ```
 
-まずはRaspberry Pi Gibbonの基板を操作できるよう、`ubuntu`ユーザを`dialout`グループに追加します。
-
-※このコマンドは1度実行すれば2度目からは実行不要です。
-
-以下のコマンドを実行します。
-
-```
-sudo gpasswd -a $USER dialout
-```
-
 本チュートリアルに従ってmicroSDを用意した場合、[Tiryoh/raspigibbon_standalone](https://github.com/Tiryoh/raspigibbon_standalone)がホームディレクトリにすでにコピーされています。
 サンプルプログラムを実行してみます。
 Raspberry Pi Gibbonが動き出すので注意してください。
