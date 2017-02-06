@@ -169,4 +169,40 @@ diskutil eject /dev/disk2
 
 ![](./images/rpi-setup-windows/04.png)
 
+Terminalを起動します。
+以下、Terminalで作業します。
+
+まず、microSD挿入前に以下のコマンドを実行して現在認識されているディスクを確認します。
+```
+ls /dev/mmcblk*
+```
+
+以下のような表示が出ると思います。
+```
+$ ls /dev/mmcblk*
+ls: cannot access '/dev/mmcblk*': No such file or directory
+```
+
+microSDを挿入後、再び以下のコマンドを実行します。
+
+```
+ls /dev/mmcblk*
+```
+
+`/dev/mmcblk0`が増えていることが確認できました。
+```
+$ ls /dev/mmcblk*
+/dev/mmcblk0
+```
+
+番号を確認後、以下のコマンドで書き込みます。
+
+```
+cd ~/Downloads
+xzcat raspberrypigibbon-ubuntu-mate-16.04-desktop-armhf-20170204.img.xz | sudo dd of=/dev/mmcblk0 bs=1M
+```
+
+書き込み終了後、microSDを取り外して完了です。
+
+
 次は[Raspberry Pi Gibbonの動作確認](tutorial-operation-check-raspigibbon)を行います。
