@@ -13,6 +13,8 @@
 * [macOS/OSX](tutorial-setup-raspberrypi#mac)
 * [Ubuntu](tutorial-setup-raspberrypi#ubuntu)
 
+---
+
 ### Windows
 
 書き込みには以下の2つのソフトウェアを使用します。
@@ -69,6 +71,8 @@
 ![](./images/rpi-setup-windows/15.png)
 
 次は[Raspberry Pi Gibbonの動作確認](tutorial-operation-check-raspigibbon)を行います。
+
+---
 
 ### Mac
 
@@ -152,6 +156,8 @@ diskutil eject /dev/disk2
 ```
 
 次は[Raspberry Pi Gibbonの動作確認](tutorial-operation-check-raspigibbon)を行います。
+
+---
 
 ### Ubuntu
 
