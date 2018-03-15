@@ -7,10 +7,14 @@ Raspberry Pi GibbonはメインボードにRaspberry Piを使った多関節式�
 Raspbian、Ubuntu等で動作します。
 ROSの入門機としてもご利用いただけます。
 
-公式サイトはこちらです。
-
+メーカホームページはこちらです。  
 [Raspberry Pi Gibbon – RT Humanoid Robot Institutes <br> http://products.rt-net.jp/ric/raspberry-pi-gibbon](http://products.rt-net.jp/ric/raspberry-pi-gibbon)
 
+ROS wikiに各種リンクをまとめています。  
+[raspigibbon_ros - ROS Wiki <br> http://wiki.ros.org/raspigibbon_ros](http://wiki.ros.org/raspigibbon_ros)  
+[ja/raspigibbon_ros - ROS Wiki <br> http://wiki.ros.org/ja/raspigibbon_ros](http://wiki.ros.org/ja/raspigibbon_ros)
+
+動作の様子（YouTube）:  
 [![](http://img.youtube.com/vi/6QW3SE0bo2U/0.jpg)](https://www.youtube.com/watch?v=6QW3SE0bo2U)
 <!-- ![](./wiki/images/raspberrypigibbons.jpg) -->
 
